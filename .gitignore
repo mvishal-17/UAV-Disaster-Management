@@ -1,5 +1,10 @@
-.env
-uav_contacts.db
-phone_captured_images/
-__pycache__/
+﻿__pycache__/
 *.pyc
+venv/
+.venv/
+.env
+*.db
+*.pt
+*.log
+.agents/
+
